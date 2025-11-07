@@ -38,18 +38,6 @@ const routes: Routes = [
         path: '',
         loadComponent: () => import('./components/dashboard/dashboard.component').then(m => m.DashboardComponent)
       },
-      {
-        path: 'issues',
-        loadComponent: () => import('./components/issue/all-issues/all-issues.component').then(m => m.AllIssuesComponent)
-      },
-    //   {
-    //     path: 'my-issues',
-    //     loadComponent: () => import('./components/dashboard/dashboard.component').then(m => m.DashboardComponent)
-    //   },
-      {
-        path: 'issue/create',
-        loadComponent: () => import('./components/issue/create-issue/create-issue.component').then(m => m.CreateIssueComponent)
-      },
     ]
   },
   {

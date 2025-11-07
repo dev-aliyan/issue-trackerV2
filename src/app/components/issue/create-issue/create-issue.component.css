@@ -1,4 +1,3 @@
-/* Input Text Styles - Compact */
 :host ::ng-deep input.p-inputtext:not(.p-dropdown-label) {
   background: rgba(17, 24, 39, 0.2);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -34,7 +33,6 @@
   background: rgba(30, 41, 59, 0.6);
 }
 
-/* Dropdown Styles - Compact */
 :host ::ng-deep .p-dropdown {
   background: rgba(17, 24, 39, 0.2) !important;
   border: 1px solid rgba(255, 255, 255, 0.08) !important;

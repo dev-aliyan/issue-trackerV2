@@ -28,9 +28,9 @@ import { MessageService } from 'primeng/api';
     CalendarModule,
     InputNumberModule,
     ButtonModule,
-    ToastModule, // keep ToastModule
+    ToastModule, 
   ],
-  providers: [MessageService], // provide the service (or provide it once at a higher level)
+  providers: [MessageService], 
 })
 export class CreateIssueComponent implements OnInit {
   @Output() issueCreated = new EventEmitter<void>();
@@ -87,7 +87,6 @@ export class CreateIssueComponent implements OnInit {
     event?.preventDefault();
     this.showMenu = false;
 
-    // validations -> toast errors
     if (!this.title.trim() || this.title.length < 5) {
       this.toastError('Title must be at least 5 characters.');
       return;
@@ -172,7 +171,6 @@ export class CreateIssueComponent implements OnInit {
     }
   }
 
-  // toast helpers
   private toastSuccess(detail: string) {
     this.messageService.add({ severity: 'success', summary: 'Success', detail });
   }
